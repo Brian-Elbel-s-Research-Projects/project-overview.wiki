@@ -1,5 +1,5 @@
 # background about the data
-this dataset captures xyz, at a student level, ...
+this dataset captures xyz, at a student level, ... it is updated every month...
 
 # codebook
 | col name | var type | label description| N | % missing |
